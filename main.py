@@ -45,7 +45,7 @@ def main() -> None:
         path = os.path.join("output", "entry.png")
         with open(path, "wb") as fh:
             fh.write(data)
-    print(f"wrote {path}: {len(data)} bytes, 1024x1024")
+    print(f"wrote {path}: {len(data)} bytes, {EXPECTED_WIDTH}x{EXPECTED_HEIGHT}")
 
 
 if __name__ == "__main__":
